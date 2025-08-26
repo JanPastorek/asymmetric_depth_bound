@@ -1,0 +1,82 @@
+
+***  SGE parallel environment prolog (entry): Mon Apr 21 20:40:52 CEST 2025  ***
+
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 2061768
+max locked memory       (kbytes, -l) 8589934592
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 10240
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 2061768
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+Creating scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_16.217862
+
+***  SGE parallel environment prolog (exit):  Mon Apr 21 20:40:52 CEST 2025  ***
+
+  Activating project at `~/partial_symmetries/test_env`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+┌ Info: Number of threads: 32
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:40
+┌ Info: Processing graph 16: d~~vFF_qlRR_ehdVQMsXS`tMFJ[DzbLGtXO{TosahPliTplRFPxQphuhNhBiJfbcMQM{osplHheZFW`deLkWmYcJUJdEmGxRMjBmcltAvMEeuTNg
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:288
+┌ Info: Size hint
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:126
+┌ Info: Processing depth: 17
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:136
+ERROR: LoadError: TaskFailedException
+
+    nested task error: MethodError: no method matching atomic_add!(::Atomic{UInt64}, ::Int64)
+    The function `atomic_add!` exists, but no method is defined for this combination of argument types.
+    
+    Closest candidates are:
+      atomic_add!(::Atomic{UInt64}, !Matched::UInt64)
+       @ Base atomics.jl:412
+      atomic_add!(!Matched::Atomic{Int64}, ::Int64)
+       @ Base atomics.jl:412
+      atomic_add!(!Matched::Atomic{UInt32}, !Matched::UInt32)
+       @ Base atomics.jl:412
+      ...
+    
+    Stacktrace:
+     [1] macro expansion
+       @ ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:163 [inlined]
+     [2] (::var"#75#threadsfor_fun#12"{var"#75#threadsfor_fun#7#13"{NautyGraph, Int64, Atomic{Bool}, Vector{Atomic{UInt64}}, Vector{Vector{UInt64}}, Int64, Vector{Any}}})(tid::Int64; onethread::Bool)
+       @ Main ./threadingconstructs.jl:253
+     [3] #75#threadsfor_fun
+       @ ./threadingconstructs.jl:220 [inlined]
+     [4] (::Base.Threads.var"#1#2"{var"#75#threadsfor_fun#12"{var"#75#threadsfor_fun#7#13"{NautyGraph, Int64, Atomic{Bool}, Vector{Atomic{UInt64}}, Vector{Vector{UInt64}}, Int64, Vector{Any}}}, Int64})()
+       @ Base.Threads ./threadingconstructs.jl:154
+
+...and 31 more exceptions.
+
+Stacktrace:
+ [1] threading_run
+   @ ./threadingconstructs.jl:173 [inlined]
+ [2] macro expansion
+   @ ./threadingconstructs.jl:190 [inlined]
+ [3] asymmetric_depth_checkpoint(g::NautyGraph, heuristics::Bool, verbose::Bool, max_depth::Int64, start_depth::Int64, checkpoint_file::String, result_file::String, idx::Int64)
+   @ Main ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:141
+ [4] top-level scope
+   @ ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:295
+in expression starting at /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:295
+
+***  SGE parallel environment epilog (entry): Mon Apr 21 20:50:17 CEST 2025  ***
+
+Removing scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_16.217862  [ 0 ]
+
+***  SGE parallel environment epilog (exit):  Mon Apr 21 20:50:18 CEST 2025  ***
+

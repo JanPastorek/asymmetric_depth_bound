@@ -1,0 +1,82 @@
+
+***  SGE parallel environment prolog (entry): Mon Apr 21 18:21:37 CEST 2025  ***
+
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 2061768
+max locked memory       (kbytes, -l) 8589934592
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 10240
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 2061768
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+Creating scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_16.217838
+
+***  SGE parallel environment prolog (exit):  Mon Apr 21 18:21:37 CEST 2025  ***
+
+  Activating project at `~/partial_symmetries/test_env`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+┌ Info: Number of threads: 32
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:40
+┌ Info: Processing graph 16: d~~vFF_qlRR_ehdVQMsXS`tMFJ[DzbLGtXO{TosahPliTplRFPxQphuhNhBiJfbcMQM{osplHheZFW`deLkWmYcJUJdEmGxRMjBmcltAvMEeuTNg
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:233
+┌ Info: Size hint
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:103
+┌ Info: Processing depth: 17
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:111
+ERROR: LoadError: MethodError: no method matching halve(::Combinatorics.Combinations)
+The function `halve` exists, but no method is defined for this combination of argument types.
+
+Closest candidates are:
+  halve(!Matched::Base.Iterators.Filter)
+   @ SplittablesBase ~/.julia/packages/SplittablesBase/FeYNd/src/implementations.jl:235
+  halve(!Matched::Base.Generator)
+   @ SplittablesBase ~/.julia/packages/SplittablesBase/FeYNd/src/implementations.jl:227
+  halve(!Matched::Transducers.GroupByViewDict{K, V, S, D} where D<:(AbstractDict{K})) where {K, V, S}
+   @ Transducers ~/.julia/packages/Transducers/fnznF/src/groupby.jl:174
+  ...
+
+Stacktrace:
+  [1] _halve(x::Combinatorics.Combinations)
+    @ Transducers ~/.julia/packages/Transducers/fnznF/src/threading_utils.jl:21
+  [2] _halve(reducible::Transducers.SizedReducible{Combinatorics.Combinations, Int64})
+    @ Transducers ~/.julia/packages/Transducers/fnznF/src/threading_utils.jl:15
+  [3] _reduce
+    @ ~/.julia/packages/Transducers/fnznF/src/reduce.jl:145 [inlined]
+  [4] _transduce_assoc_nocomplete
+    @ ~/.julia/packages/Transducers/fnznF/src/reduce.jl:131 [inlined]
+  [5] #transduce_assoc#253
+    @ ~/.julia/packages/Transducers/fnznF/src/reduce.jl:108 [inlined]
+  [6] transduce_assoc
+    @ ~/.julia/packages/Transducers/fnznF/src/reduce.jl:84 [inlined]
+  [7] foldxt
+    @ ~/.julia/packages/Transducers/fnznF/src/reduce.jl:235 [inlined]
+  [8] foreach(f::var"#1#4"{NautyGraph, Int64, Atomic{Bool}, Atomic{Int64}, Vector{UInt64}, Int64}, itr::Base.Generator{Combinatorics.Combinations, Combinatorics.var"#10#13"{Combinatorics.var"#reorder#11"{UnitRange{Int64}}}}; kw::@Kwargs{})
+    @ ThreadsX.Implementations ~/.julia/packages/ThreadsX/Bml38/src/foreach.jl:118
+  [9] foreach
+    @ ~/.julia/packages/ThreadsX/Bml38/src/foreach.jl:118 [inlined]
+ [10] asymmetric_depth_checkpoint(g::NautyGraph, heuristics::Bool, verbose::Bool, max_depth::Int64, start_depth::Int64, checkpoint_file::String, result_file::String, idx::Int64)
+    @ Main ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:115
+ [11] top-level scope
+    @ ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:240
+in expression starting at /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara_memoryLow2.jl:240
+
+***  SGE parallel environment epilog (entry): Mon Apr 21 18:22:57 CEST 2025  ***
+
+Removing scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_16.217838  [ 0 ]
+
+***  SGE parallel environment epilog (exit):  Mon Apr 21 18:22:58 CEST 2025  ***
+

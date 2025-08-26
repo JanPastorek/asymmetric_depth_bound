@@ -1,0 +1,59 @@
+
+***  SGE parallel environment prolog (entry): Mon Apr 21 14:45:22 CEST 2025  ***
+
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 2061768
+max locked memory       (kbytes, -l) 8589934592
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 10240
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 2061768
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+Creating scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_165.217814
+
+***  SGE parallel environment prolog (exit):  Mon Apr 21 14:45:22 CEST 2025  ***
+
+  Activating project at `~/partial_symmetries/test_env`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+┌ Info: Number of threads: 32
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:40
+┌ Info: Processing graph 165: d~~vVBPo|QScf@eNQRkR\\`suFMcLsZGyT`mRU_myjPKib[kRTLUQqrJHUqgyLJpyLwF@KrDlrHdlDRHatqxSmWqeYJTqAsxTYMpqbdJX\\sE[plbM
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:285
+┌ Info: Size hint
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:126
+┌ Info: Processing depth: 17
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:135
+┌ Info: Candidate found at depth 17 for combination: [1, 2, 3, 4, 8, 9, 11, 12, 13, 18, 19, 21, 22, 23, 24, 25, 27, 29, 30, 32]
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:153
+┌ Info: Processed batch of size 1590536871 at depth 17
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:167
+┌ Info: Candidate detected in batch at depth 17; breaking out of batching.
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:171
+ERROR: LoadError: UndefVarError: `g6_lines` not defined in `Main`
+Stacktrace:
+ [1] macro expansion
+   @ logging/logging.jl:383 [inlined]
+ [2] top-level scope
+   @ ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:393
+in expression starting at /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:295
+
+***  SGE parallel environment epilog (entry): Mon Apr 21 14:55:22 CEST 2025  ***
+
+Removing scratch folder: compute-9-0.local:/scratch/pastorek20/JULIA/g_165.217814  [ 0 ]
+
+***  SGE parallel environment epilog (exit):  Mon Apr 21 14:55:23 CEST 2025  ***
+

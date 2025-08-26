@@ -1,0 +1,60 @@
+
+***  SGE parallel environment prolog (entry): Thu Apr 17 00:35:07 CEST 2025  ***
+
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 1029461
+max locked memory       (kbytes, -l) 8589934592
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 10240
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 1029461
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+Creating scratch folder: compute-0-7.local:/scratch/pastorek20/JULIA/g_19.216475
+
+***  SGE parallel environment prolog (exit):  Thu Apr 17 00:35:07 CEST 2025  ***
+
+  Activating project at `~/partial_symmetries/test_env`
+    Updating registry at `~/.julia/registries/General.toml`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+   Resolving package versions...
+  No Changes to `~/partial_symmetries/test_env/Project.toml`
+  No Changes to `~/partial_symmetries/test_env/Manifest.toml`
+┌ Info: Number of threads: 32
+└ @ Main /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:40
+ERROR: LoadError: SystemError: opening file "/home/p/pastorek20/projects/partial_symmetries_/experiments/candidates_asymdepth_bound.txt": No such file or directory
+Stacktrace:
+ [1] systemerror(p::String, errno::Int32; extrainfo::Nothing)
+   @ Base ./error.jl:176
+ [2] systemerror
+   @ ./error.jl:175 [inlined]
+ [3] open(fname::String; lock::Bool, read::Nothing, write::Nothing, create::Nothing, truncate::Nothing, append::Nothing)
+   @ Base ./iostream.jl:295
+ [4] open
+   @ ./iostream.jl:277 [inlined]
+ [5] open(f::Base.var"#472#473"{String}, args::String; kwargs::@Kwargs{})
+   @ Base ./io.jl:408
+ [6] open
+   @ ./io.jl:407 [inlined]
+ [7] read(filename::String, ::Type{String})
+   @ Base ./io.jl:507
+ [8] top-level scope
+   @ ~/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:170
+in expression starting at /home/pastorek20/partial_symmetries/experiments/candidate_checker_hpcFast_clara.jl:170
+
+***  SGE parallel environment epilog (entry): Thu Apr 17 00:35:27 CEST 2025  ***
+
+Removing scratch folder: compute-0-7.local:/scratch/pastorek20/JULIA/g_19.216475  [ 0 ]
+
+***  SGE parallel environment epilog (exit):  Thu Apr 17 00:35:28 CEST 2025  ***
+

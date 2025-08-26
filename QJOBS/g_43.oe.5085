@@ -1,0 +1,32 @@
+
+***  SGE parallel environment prolog (entry): Sat Apr 19 12:15:37 CEST 2025  ***
+
+core file size          (blocks, -c) unlimited
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 2061647
+max locked memory       (kbytes, -l) 8589934592
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 10240
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 2061647
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+Creating scratch folder: compute-1-4.local:/scratch/pastorek20/JULIA/g_43.217168
+
+***  SGE parallel environment prolog (exit):  Sat Apr 19 12:15:37 CEST 2025  ***
+
+/opt/gridengine/default/spool/compute-1-4/job_scripts/217168: line 42: 185215 Killed                  $JULIA_BIN/julia -t $cores $ifile $flags
+
+***  SGE parallel environment epilog (entry): Sat Apr 19 15:37:11 CEST 2025  ***
+
+Removing scratch folder: compute-1-4.local:/scratch/pastorek20/JULIA/g_43.217168  [ 0 ]
+
+***  SGE parallel environment epilog (exit):  Sat Apr 19 15:37:12 CEST 2025  ***
+
