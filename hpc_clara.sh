@@ -1,4 +1,4 @@
-for i in {1..174}; do
+for i in {1..173}; do
   subjulia.sh \
     -i experiments/candidate_checker_hpcFast_clara_memoryLow2.jl \
     -c 32 \
